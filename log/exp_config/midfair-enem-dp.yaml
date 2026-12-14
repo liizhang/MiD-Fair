@@ -1,0 +1,11 @@
+model: 2nn
+downstream_model: random_forest
+lr: 0.001
+num_round: 20
+batch_size: 1024
+
+dual_params_lr: 0.005
+dual_params_bound: 5
+tau: 0.02
+midfair_num_round: 25
+midfair_batch_size: 8192

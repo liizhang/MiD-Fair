@@ -1,0 +1,11 @@
+model: resnet
+downstream_model: resnet50
+lr: 0.0003
+num_round: 15
+batch_size: 256
+
+dual_params_lr: 0.001
+dual_params_bound: 100
+tau: 0.1
+midfair_num_round: 50
+midfair_batch_size: 1024
