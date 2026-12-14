@@ -1,0 +1,39 @@
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.coverage
+.venv/
+venv/
+.idea/
+.vscode/
+
+# Datasets and generated caches
+/data/**
+!/data/README.md
+*.mmap
+
+# Model checkpoints
+/saved_model/**
+!/saved_model/README.md
+*.pth
+*.pt
+*.ckpt
+*.pkl.lock
+
+# Runtime logs; keep only reusable experiment configs
+/log/**
+!/log/README.md
+!/log/exp_config/
+!/log/exp_config/**
+
+# Generated results and plots
+/outputs/
+*.xlsx
+*.csv
+*.png
+*.pdf
+
+# Local secrets and machine-specific files
+.env
+*.key
+*.pem
